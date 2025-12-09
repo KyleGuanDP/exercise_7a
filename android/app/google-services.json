@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670082817412",
+    "project_id": "exercise7b",
+    "storage_bucket": "exercise7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670082817412:android:bb1967a3550b4d486251d1",
+        "android_client_info": {
+          "package_name": "com.example.camera_exercise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATHejLVSilTNUYja7H-J0OPDP61tjgPQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
